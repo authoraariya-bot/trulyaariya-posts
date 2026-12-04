@@ -44,6 +44,7 @@ import { Ref2Apology } from "./write/Ref2Apology";
 import { Ref2Thirty } from "./write/Ref2Thirty";
 import { Ref2Universe } from "./write/Ref2Universe";
 import { Ref2Stayed } from "./write/Ref2Stayed";
+import { Ref2Human } from "./write/Ref2Human";
 import { Ref2ThirtySide } from "./write/Ref2ThirtySide";
 import { Ref2ThirtyCameo } from "./write/Ref2ThirtyCameo";
 import { Ref2ThirtyTorn } from "./write/Ref2ThirtyTorn";
@@ -106,6 +107,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Ref2ThirtyTorn" component={Ref2ThirtyTorn} durationInFrames={450} fps={30} width={1080} height={1920} />
     <Composition id="Ref2ThirtyCameo" component={Ref2ThirtyCameo} durationInFrames={450} fps={30} width={1080} height={1920} />
     <Composition id="Ref2ThirtySide" component={Ref2ThirtySide} durationInFrames={450} fps={30} width={1080} height={1920} />
+    <Composition id="Ref2Human" component={Ref2Human} durationInFrames={450} fps={30} width={1080} height={1920} />
     <Composition id="Ref2Stayed" component={Ref2Stayed} durationInFrames={450} fps={30} width={1080} height={1920} />
     <Composition id="Ref2Universe" component={Ref2Universe} durationInFrames={450} fps={30} width={1080} height={1920} />
     <Composition id="Ref2Thirty" component={Ref2Thirty} durationInFrames={450} fps={30} width={1080} height={1920} />
