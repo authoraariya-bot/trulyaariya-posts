@@ -51,3 +51,4 @@ Approved look (5 Nov): Aariya's reference posts — old-page letter with a photo
 | 19 | Left it to the universe | old book page, no image | long story piece in 5 scenes, 36px; red underlines; peach highlight on the last line | writing-19-left-it-to-the-universe.mp4 |
 | 20 | The one who stayed | old book page, no image | 44px; opening quote in italics; red underlines; peach highlight on the last two lines; + book line | writing-20-the-one-who-stayed.mp4 |
 | 21 | Sometimes I let sadness win | old book page, no image | 43px, centred; red underlines; peach highlight on the last line; no book line | writing-21-sadness-win.mp4 |
+| 22 | Labels | old book page, no image | story piece, 38px; red underlines; peach highlight on the last two lines; no book line | writing-22-labels.mp4 |
