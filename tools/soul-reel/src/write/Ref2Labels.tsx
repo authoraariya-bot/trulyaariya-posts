@@ -46,17 +46,17 @@ export const Ref2Labels: React.FC = () => {
         <filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={2} seed={3} /><feColorMatrix type="matrix" values="0 0 0 0 0.3  0 0 0 0 0.25  0 0 0 0 0.18  0 0 0 0.55 0" /></filter>
         <rect width={1080} height={1920} filter="url(#g)" opacity={0.14} />
       </svg>
-      <div style={{ position: "absolute", left: 96, top: 330, width: 848, fontFamily: "EBG", fontSize: 38, lineHeight: 1.18, letterSpacing: -0.4, color: "#141414", whiteSpace: "nowrap" }}>
+      <div style={{ position: "absolute", left: 96, top: 288, width: 848, fontFamily: "EBG", fontSize: 38, lineHeight: 1.32, letterSpacing: -0.4, color: "#141414", whiteSpace: "nowrap" }}>
         {ST.map((st, i) => (
-          <div key={i} style={{ marginTop: i ? 24 : 0 }}>{st.map((l, k) => <div key={k}>{l}</div>)}</div>
+          <div key={i} style={{ marginTop: i ? 18 : 0 }}>{st.map((l, k) => <div key={k}>{l}</div>)}</div>
         ))}
-        <div style={{ marginTop: 26, fontStyle: "italic", fontSize: 42 }}>
+        <div style={{ marginTop: 18, fontStyle: "italic", fontSize: 41, lineHeight: 1.3 }}>
           <div>That’s when I realised the labels they gave me</div>
           <div>were never my reality.</div>
           <div style={{ marginTop: 6 }}><H>They were just their version of me.</H></div>
           <div><H>Never the real one.</H></div>
         </div>
-        <div style={{ marginTop: 32, fontSize: 50, fontStyle: "italic", letterSpacing: 0 }}>truly yours, @trulyaariya</div>
+        <div style={{ marginTop: 18, fontSize: 46, fontStyle: "italic", letterSpacing: 0 }}>truly yours, @trulyaariya</div>
       </div>
     </AbsoluteFill>
   );
