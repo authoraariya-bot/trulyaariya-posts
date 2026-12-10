@@ -27,10 +27,11 @@ const H: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <span style={{ background: "linear-gradient(transparent 12%, rgba(240,150,110,0.55) 12%, rgba(240,150,110,0.55) 92%, transparent 92%)", borderRadius: 6, padding: "0 6px", margin: "0 -6px" }}>{children}</span>
 );
 
+// shorter version (Aariya, 10 Dec)
 const ST: React.ReactNode[][] = [
-  [<span style={{ fontStyle: "italic", fontSize: "1.08em" }}>I always believed the <S>labels</S> someone I loved gave me.</span>],
+  [<span style={{ fontStyle: "italic", fontSize: "1.06em" }}>I always believed the <S>labels</S> someone I loved gave me.</span>],
   [<>They called me “<S>too confrontational</S>.”</>, <>“Someone who makes a <S>big deal out of nothing</S>.”</>, "And slowly, I started believing it."],
-  ["Every time something hurt me, I’d stop and ask myself,", <>“Is this really wrong, or am I <S>overthinking</S> again?”</>, <>I began <S>doubting my own feelings</S></>, "before I could even say them out loud."],
+  ["Every time something hurt me, I’d stop and ask myself,", <>“Is this really wrong, or am I <S>overthinking</S> again?”</>, <>I began <S>doubting my own feelings</S>.</>],
   ["Labels are like stickers.", <>They take a second to stick, and <S>years to peel off</S>.</>],
   ["And then the universe sent someone new.", "Someone who listened when I spoke up, and said,", "“You’re not confrontational.", <>You just <S>care enough to say it</S>.”</>],
   [<>And just like that, <S>one kind sentence</S></>, "washed away years of tags."],
@@ -46,17 +47,15 @@ export const Ref2Labels: React.FC = () => {
         <filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={2} seed={3} /><feColorMatrix type="matrix" values="0 0 0 0 0.3  0 0 0 0 0.25  0 0 0 0 0.18  0 0 0 0.55 0" /></filter>
         <rect width={1080} height={1920} filter="url(#g)" opacity={0.14} />
       </svg>
-      <div style={{ position: "absolute", left: 96, top: 288, width: 848, fontFamily: "EBG", fontSize: 38, lineHeight: 1.32, letterSpacing: -0.4, color: "#141414", whiteSpace: "nowrap" }}>
+      <div style={{ position: "absolute", left: 96, top: 300, width: 848, fontFamily: "EBG", fontSize: 41, lineHeight: 1.32, letterSpacing: -0.4, color: "#141414", whiteSpace: "nowrap" }}>
         {ST.map((st, i) => (
-          <div key={i} style={{ marginTop: i ? 18 : 0 }}>{st.map((l, k) => <div key={k}>{l}</div>)}</div>
+          <div key={i} style={{ marginTop: i ? 26 : 0 }}>{st.map((l, k) => <div key={k}>{l}</div>)}</div>
         ))}
-        <div style={{ marginTop: 18, fontStyle: "italic", fontSize: 41, lineHeight: 1.3 }}>
-          <div>That’s when I realised the labels they gave me</div>
-          <div>were never my reality.</div>
-          <div style={{ marginTop: 6 }}><H>They were just their version of me.</H></div>
-          <div><H>Never the real one.</H></div>
+        <div style={{ marginTop: 26, fontStyle: "italic", fontSize: 45, lineHeight: 1.3 }}>
+          <div><H>That’s when I realised the labels they gave me</H></div>
+          <div><H>were never my reality.</H></div>
         </div>
-        <div style={{ marginTop: 18, fontSize: 46, fontStyle: "italic", letterSpacing: 0 }}>truly yours, @trulyaariya</div>
+        <div style={{ marginTop: 28, fontSize: 50, fontStyle: "italic", letterSpacing: 0 }}>truly yours, @trulyaariya</div>
       </div>
     </AbsoluteFill>
   );
