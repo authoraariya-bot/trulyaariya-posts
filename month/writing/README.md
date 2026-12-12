@@ -52,3 +52,4 @@ Approved look (5 Nov): Aariya's reference posts — old-page letter with a photo
 | 20 | The one who stayed | old book page, no image | 44px; opening quote in italics; red underlines; peach highlight on the last two lines; + book line | writing-20-the-one-who-stayed.mp4 |
 | 21 | Sometimes I let sadness win | old book page, no image | 43px, centred; red underlines; peach highlight on the last line; no book line | writing-21-sadness-win.mp4 |
 | 22 | Labels | old book page, no image | story piece, 38px; red underlines; peach highlight on the last two lines; no book line | writing-22-labels.mp4 |
+| 23 | Why do you believe in God | old book page | Kedarnath temple at sunrise (Aariya's image, slow push-in); shayari in big italics; red underlines; peach highlight on the last line; no book line | writing-23-believe-in-god.mp4 |
