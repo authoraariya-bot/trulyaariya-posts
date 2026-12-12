@@ -51,10 +51,10 @@ export const Ref2Believe: React.FC = () => {
           <div key={i} style={{ marginTop: i ? 34 : 0 }}>{st.map((l, k) => <div key={k}>{l}</div>)}</div>
         ))}
         <div style={{ marginTop: 48, fontStyle: "italic", fontSize: 56, lineHeight: 1.28 }}>
-          <div>Wo girte dekhna chahte hain mujhe,</div>
+          <div>“Wo girte dekhna chahte hain mujhe,</div>
           <div>par wo har baar <S>sambhal leta hai</S>.</div>
           <div style={{ marginTop: 34 }}>Jab duniya likh deti hai <S>haar</S> meri,</div>
-          <div><H>wo meri jeet likh deta hai.</H></div>
+          <div><H>wo meri jeet likh deta hai.”</H></div>
         </div>
         <div style={{ marginTop: 46, fontSize: 52, fontStyle: "italic", letterSpacing: 0 }}>truly yours, @trulyaariya</div>
       </div>
